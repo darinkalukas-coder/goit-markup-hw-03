@@ -1,9 +1,15 @@
 .hero {
   background-color: #2e2f42;
+  padding-top: 188px;
+  padding-bottom: 188px;
   text-align: center;
 }
 
 .hero-title {
+  max-width: 496px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 48px;
   color: #fff;
   font-size: 56px;
   font-weight: 700;
@@ -12,6 +18,11 @@
 }
 
 .primary-button {
+  display: inline-block;
+  min-width: 169px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 4px;
   cursor: pointer;
   background-color: #4d5ae5;
   color: #fff;
