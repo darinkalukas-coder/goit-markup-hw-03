@@ -6,13 +6,12 @@
 .header-container {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 76px;
 }
 
 .navigation {
   display: flex;
   align-items: center;
-  gap: 76px;
 }
 
 .logo {
@@ -53,6 +52,7 @@
 }
 
 .contacts {
+  margin-left: auto;
   font-style: normal;
 }
 

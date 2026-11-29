@@ -3,6 +3,16 @@
   padding-bottom: 120px;
 }
 
+.section-title {
+  margin-bottom: 72px;
+  color: #2e2f42;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
 .portfolio-list {
   display: flex;
   flex-wrap: wrap;
