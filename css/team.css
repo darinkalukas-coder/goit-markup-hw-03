@@ -1,0 +1,39 @@
+.team {
+  background-color: #f4f4fd;
+}
+
+.section-title {
+  color: #2e2f42;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.11;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+
+.team-list {
+  list-style: none;
+}
+
+.team-card {
+  background-color: #fff;
+}
+
+.team-card-content {
+  text-align: center;
+}
+
+.team-card h3 {
+  color: #2e2f42;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+.team-card p {
+  color: #434455;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+}
